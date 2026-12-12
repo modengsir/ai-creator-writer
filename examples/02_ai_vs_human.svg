@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 430" width="760" height="430">
+  <defs>
+    <style>
+      .hd-title {
+        font-family: "Songti SC", "STSong", "Noto Serif CJK SC", "Source Han Serif SC", "SimSun", Georgia, serif;
+        font-size: 32px; font-weight: 900; fill: #161616; letter-spacing: 1px;
+      }
+      .hd-sub {
+        font-family: "Songti SC", "STSong", "Noto Serif CJK SC", "Source Han Serif SC", "SimSun", Georgia, serif;
+        font-size: 21px; font-weight: 700; fill: #161616;
+      }
+      .hd-node {
+        font-family: "Songti SC", "STSong", "Noto Serif CJK SC", "Source Han Serif SC", "SimSun", Georgia, serif;
+        font-size: 20px; font-weight: 700; fill: #161616;
+      }
+      .hd-node-sm {
+        font-family: "Songti SC", "STSong", "Noto Serif CJK SC", "Source Han Serif SC", "SimSun", Georgia, serif;
+        font-size: 16.5px; font-weight: 700; fill: #161616;
+      }
+      .hd-node-red {
+        font-family: "Songti SC", "STSong", "Noto Serif CJK SC", "Source Han Serif SC", "SimSun", Georgia, serif;
+        font-size: 20px; font-weight: 900; fill: #9E1C1C;
+      }
+      .hd-foot {
+        font-family: "Songti SC", "STSong", "Noto Serif CJK SC", "Source Han Serif SC", "SimSun", Georgia, serif;
+        font-size: 20px; font-weight: 600; fill: #1F1D1A; letter-spacing: 0.4px;
+      }
+    </style>
+    <filter id="inkRough" x="-10%" y="-10%" width="120%" height="120%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.042" numOctaves="3" seed="7" result="noise"/>
+      <feDisplacementMap in="SourceGraphic" in2="noise" scale="1.9" xChannelSelector="R" yChannelSelector="G"/>
+    </filter>
+    <filter id="paperGrain" x="0%" y="0%" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.75" numOctaves="3" seed="11" result="grain"/>
+      <feColorMatrix type="matrix" values="0 0 0 0 0.45  0 0 0 0 0.36  0 0 0 0 0.24  0 0 0 0.032 0"/>
+    </filter>
+  </defs>
+
+  <rect width="760" height="430" fill="#FAF3E6"/>
+  <rect width="760" height="430" filter="url(#paperGrain)" opacity="0.9"/>
+
+  <text x="44" y="64" class="hd-title">AI 提效与人的判断</text>
+  <path d="M 44 78 Q 195.0 75.5 346 77.5" fill="none" stroke="#161616" stroke-width="2.6" stroke-linecap="round" filter="url(#inkRough)"/>
+
+  <g filter="url(#inkRough)">
+    <text x="195" y="138" text-anchor="middle" class="hd-sub" filter="none">AI 负责高频生产</text><path d="M 105 150 Q 195 148 285 150" fill="none" stroke="#161616" stroke-width="2.2"/><g transform="translate(145,244) scale(0.95)">
+      <rect x="-46" y="-36" width="92" height="62" rx="6" fill="#FAF3E6" stroke="#161616" stroke-width="2.8"/>
+      <path d="M -56 26 L 56 26 L 46 38 L -46 38 Z" fill="#FAF3E6" stroke="#161616" stroke-width="2.8" stroke-linejoin="round"/>
+      <rect x="-22" y="-22" width="44" height="34" rx="5" fill="#FAF3E6" stroke="#161616" stroke-width="2.4"/>
+      <line x1="-10" y1="-22" x2="-10" y2="-29" stroke="#161616" stroke-width="2.2"/>
+      <line x1="0" y1="-22" x2="0" y2="-29" stroke="#161616" stroke-width="2.2"/>
+      <line x1="10" y1="-22" x2="10" y2="-29" stroke="#161616" stroke-width="2.2"/>
+      <line x1="-10" y1="12" x2="-10" y2="19" stroke="#161616" stroke-width="2.2"/>
+      <line x1="0" y1="12" x2="0" y2="19" stroke="#161616" stroke-width="2.2"/>
+      <line x1="10" y1="12" x2="10" y2="19" stroke="#161616" stroke-width="2.2"/>
+      <line x1="-22" y1="-10" x2="-29" y2="-10" stroke="#161616" stroke-width="2.2"/>
+      <line x1="-22" y1="0" x2="-29" y2="0" stroke="#161616" stroke-width="2.2"/>
+      <line x1="22" y1="-10" x2="29" y2="-10" stroke="#161616" stroke-width="2.2"/>
+      <line x1="22" y1="0" x2="29" y2="0" stroke="#161616" stroke-width="2.2"/>
+      <text x="0" y="2" text-anchor="middle" style="font-size:18px;font-weight:900;fill:#161616;font-family:'PingFang SC', 'Noto Sans CJK SC', 'Microsoft YaHei', sans-serif;">AI</text>
+    </g><path d="M 206 244 Q 223.0 242.5 240 244" fill="none" stroke="#161616" stroke-width="2.7" stroke-linecap="round"/><path d="M 229 237 L 240 244 L 229 251" fill="none" stroke="#161616" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/><g transform="translate(288,244) scale(1.05)">
+      <rect x="-24" y="-28" width="44" height="54" rx="4" fill="#FAF3E6" stroke="#161616" stroke-width="2.6" transform="rotate(6)"/>
+      <rect x="-28" y="-32" width="46" height="56" rx="4" fill="#FAF3E6" stroke="#161616" stroke-width="2.8" transform="rotate(-4)"/>
+      <line x1="-16" y1="-16" x2="6" y2="-16" stroke="#161616" stroke-width="2.5" stroke-linecap="round"/>
+      <line x1="-16" y1="-4" x2="4" y2="-4" stroke="#161616" stroke-width="2.5" stroke-linecap="round"/>
+      <line x1="-16" y1="8" x2="-4" y2="8" stroke="#161616" stroke-width="2.5" stroke-linecap="round"/>
+      <path d="M -2 6 L 4 14 L 15 -1" fill="none" stroke="#9E1C1C" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+    </g><text x="565" y="138" text-anchor="middle" class="hd-sub" filter="none">人把关需求与合规</text><path d="M 470 150 Q 565 148 660 150" fill="none" stroke="#161616" stroke-width="2.2"/><g transform="translate(502,240) scale(1.05)">
+      <circle cx="0" cy="-10" r="24" fill="#FAF3E6" stroke="#161616" stroke-width="2.8"/>
+      <path d="M -24 -12 C -28 -34 -8 -44 10 -40 C 26 -36 30 -18 24 -8 C 16 -22 -14 -24 -24 -12 Z" fill="#161616"/>
+      <circle cx="-8" cy="-10" r="2.5" fill="#161616"/>
+      <circle cx="7" cy="-10" r="2.5" fill="#161616"/>
+      <path d="M -5 1 Q 1 6 7 1" fill="none" stroke="#161616" stroke-width="2.4" stroke-linecap="round"/>
+      <path d="M -32 46 C -28 20 -14 14 0 14 C 14 14 28 20 32 46" fill="#FAF3E6" stroke="#161616" stroke-width="2.8" stroke-linecap="round"/>
+    </g><path d="M 552 244 Q 569.0 242.5 586 244" fill="none" stroke="#9E1C1C" stroke-width="3.0" stroke-linecap="round"/><path d="M 575 237 L 586 244 L 575 251" fill="none" stroke="#9E1C1C" stroke-width="3.0" stroke-linecap="round" stroke-linejoin="round"/><g transform="translate(636,242) scale(1.02)">
+      <path d="M 0 -42 L 36 -28 L 36 4 C 36 28 18 42 0 50 C -18 42 -36 28 -36 4 L -36 -28 Z"
+            fill="#FAF3E6" stroke="#161616" stroke-width="2.8" stroke-linejoin="round"/>
+      <path d="M -14 4 L -3 16 L 17 -10" fill="none" stroke="#9E1C1C" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+  </g>
+
+  <text x="44" y="398" class="hd-foot">AI 加速生产，由人判断什么值得做。</text>
+</svg>

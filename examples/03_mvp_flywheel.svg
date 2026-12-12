@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 430" width="760" height="430">
+  <defs>
+    <style>
+      .hd-title {
+        font-family: "Songti SC", "STSong", "Noto Serif CJK SC", "Source Han Serif SC", "SimSun", Georgia, serif;
+        font-size: 32px; font-weight: 900; fill: #161616; letter-spacing: 1px;
+      }
+      .hd-sub {
+        font-family: "Songti SC", "STSong", "Noto Serif CJK SC", "Source Han Serif SC", "SimSun", Georgia, serif;
+        font-size: 21px; font-weight: 700; fill: #161616;
+      }
+      .hd-node {
+        font-family: "Songti SC", "STSong", "Noto Serif CJK SC", "Source Han Serif SC", "SimSun", Georgia, serif;
+        font-size: 20px; font-weight: 700; fill: #161616;
+      }
+      .hd-node-sm {
+        font-family: "Songti SC", "STSong", "Noto Serif CJK SC", "Source Han Serif SC", "SimSun", Georgia, serif;
+        font-size: 16.5px; font-weight: 700; fill: #161616;
+      }
+      .hd-node-red {
+        font-family: "Songti SC", "STSong", "Noto Serif CJK SC", "Source Han Serif SC", "SimSun", Georgia, serif;
+        font-size: 20px; font-weight: 900; fill: #9E1C1C;
+      }
+      .hd-foot {
+        font-family: "Songti SC", "STSong", "Noto Serif CJK SC", "Source Han Serif SC", "SimSun", Georgia, serif;
+        font-size: 20px; font-weight: 600; fill: #1F1D1A; letter-spacing: 0.4px;
+      }
+    </style>
+    <filter id="inkRough" x="-10%" y="-10%" width="120%" height="120%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.042" numOctaves="3" seed="7" result="noise"/>
+      <feDisplacementMap in="SourceGraphic" in2="noise" scale="1.9" xChannelSelector="R" yChannelSelector="G"/>
+    </filter>
+    <filter id="paperGrain" x="0%" y="0%" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.75" numOctaves="3" seed="11" result="grain"/>
+      <feColorMatrix type="matrix" values="0 0 0 0 0.45  0 0 0 0 0.36  0 0 0 0 0.24  0 0 0 0.032 0"/>
+    </filter>
+  </defs>
+
+  <rect width="760" height="430" fill="#FAF3E6"/>
+  <rect width="760" height="430" filter="url(#paperGrain)" opacity="0.9"/>
+
+  <text x="44" y="64" class="hd-title">爆款长文 6 步闭环</text>
+  <path d="M 44 78 Q 195.0 75.5 346 77.5" fill="none" stroke="#161616" stroke-width="2.6" stroke-linecap="round" filter="url(#inkRough)"/>
+
+  <g filter="url(#inkRough)">
+    <ellipse cx="380" cy="126" rx="66" ry="28" fill="#FAF3E6" stroke="#161616" stroke-width="2.6"/><text x="380" y="133" text-anchor="middle" class="hd-node" filter="none">定选题</text><ellipse cx="570" cy="176" rx="66" ry="28" fill="#FAF3E6" stroke="#161616" stroke-width="2.6"/><text x="570" y="183" text-anchor="middle" class="hd-node" filter="none">挖实料</text><ellipse cx="570" cy="276" rx="66" ry="28" fill="#FAF3E6" stroke="#161616" stroke-width="2.6"/><text x="570" y="283" text-anchor="middle" class="hd-node" filter="none">写活人</text><ellipse cx="380" cy="326" rx="66" ry="28" fill="#FAF3E6" stroke="#161616" stroke-width="2.6"/><text x="380" y="333" text-anchor="middle" class="hd-node" filter="none">过合规</text><ellipse cx="190" cy="276" rx="66" ry="28" fill="#FAF3E6" stroke="#161616" stroke-width="2.6"/><text x="190" y="283" text-anchor="middle" class="hd-node" filter="none">配手绘</text><ellipse cx="190" cy="176" rx="66" ry="28" fill="#FAF3E6" stroke="#9E1C1C" stroke-width="3.0"/><text x="190" y="183" text-anchor="middle" class="hd-node-red" filter="none">拿增长</text><path d="M 450 130 Q 502 136 536 152" fill="none" stroke="#161616" stroke-width="2.7" stroke-linecap="round"/><path d="M 523.4 155.2 L 536 152 L 530.5 140.2" fill="none" stroke="#161616" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/><path d="M 584 208 Q 590 226 584 244" fill="none" stroke="#161616" stroke-width="2.7" stroke-linecap="round"/><path d="M 579.3 231.9 L 584 244 L 595.0 237.1" fill="none" stroke="#161616" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/><path d="M 536 300 Q 502 316 450 322" fill="none" stroke="#161616" stroke-width="2.7" stroke-linecap="round"/><path d="M 459.0 312.6 L 450 322 L 460.9 329.1" fill="none" stroke="#161616" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/><path d="M 310 322 Q 258 316 224 300" fill="none" stroke="#161616" stroke-width="2.7" stroke-linecap="round"/><path d="M 236.6 296.8 L 224 300 L 229.5 311.8" fill="none" stroke="#161616" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/><path d="M 176 244 Q 170 226 176 208" fill="none" stroke="#161616" stroke-width="2.7" stroke-linecap="round"/><path d="M 180.7 220.1 L 176 208 L 165.0 214.9" fill="none" stroke="#161616" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/><path d="M 224 152 Q 258 136 310 130" fill="none" stroke="#9E1C1C" stroke-width="3.0" stroke-linecap="round"/><path d="M 301.0 139.4 L 310 130 L 299.1 122.9" fill="none" stroke="#9E1C1C" stroke-width="3.0" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <text x="44" y="398" class="hd-foot">先跑通一篇高收藏实战长文，再沉淀可复用资产。</text>
+</svg>

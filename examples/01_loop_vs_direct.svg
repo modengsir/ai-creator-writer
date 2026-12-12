@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 430" width="760" height="430">
+  <defs>
+    <style>
+      .hd-title {
+        font-family: "Songti SC", "STSong", "Noto Serif CJK SC", "Source Han Serif SC", "SimSun", Georgia, serif;
+        font-size: 32px; font-weight: 900; fill: #161616; letter-spacing: 1px;
+      }
+      .hd-sub {
+        font-family: "Songti SC", "STSong", "Noto Serif CJK SC", "Source Han Serif SC", "SimSun", Georgia, serif;
+        font-size: 21px; font-weight: 700; fill: #161616;
+      }
+      .hd-node {
+        font-family: "Songti SC", "STSong", "Noto Serif CJK SC", "Source Han Serif SC", "SimSun", Georgia, serif;
+        font-size: 20px; font-weight: 700; fill: #161616;
+      }
+      .hd-node-sm {
+        font-family: "Songti SC", "STSong", "Noto Serif CJK SC", "Source Han Serif SC", "SimSun", Georgia, serif;
+        font-size: 16.5px; font-weight: 700; fill: #161616;
+      }
+      .hd-node-red {
+        font-family: "Songti SC", "STSong", "Noto Serif CJK SC", "Source Han Serif SC", "SimSun", Georgia, serif;
+        font-size: 20px; font-weight: 900; fill: #9E1C1C;
+      }
+      .hd-foot {
+        font-family: "Songti SC", "STSong", "Noto Serif CJK SC", "Source Han Serif SC", "SimSun", Georgia, serif;
+        font-size: 20px; font-weight: 600; fill: #1F1D1A; letter-spacing: 0.4px;
+      }
+    </style>
+    <filter id="inkRough" x="-10%" y="-10%" width="120%" height="120%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.042" numOctaves="3" seed="7" result="noise"/>
+      <feDisplacementMap in="SourceGraphic" in2="noise" scale="1.9" xChannelSelector="R" yChannelSelector="G"/>
+    </filter>
+    <filter id="paperGrain" x="0%" y="0%" width="100%" height="100%">
+      <feTurbulence type="fractalNoise" baseFrequency="0.75" numOctaves="3" seed="11" result="grain"/>
+      <feColorMatrix type="matrix" values="0 0 0 0 0.45  0 0 0 0 0.36  0 0 0 0 0.24  0 0 0 0.032 0"/>
+    </filter>
+  </defs>
+
+  <rect width="760" height="430" fill="#FAF3E6"/>
+  <rect width="760" height="430" filter="url(#paperGrain)" opacity="0.9"/>
+
+  <text x="44" y="64" class="hd-title">绕路与直接变现</text>
+  <path d="M 44 78 Q 166.5 75.5 289 77.5" fill="none" stroke="#161616" stroke-width="2.6" stroke-linecap="round" filter="url(#inkRough)"/>
+
+  <g filter="url(#inkRough)">
+    <rect x="122.0" y="154.0" width="136" height="48" rx="12" fill="#FAF3E6" stroke="#161616" stroke-width="2.5"/><text x="190" y="185" text-anchor="middle" class="hd-node" filter="none">学工具</text><path d="M 266 178 Q 285.0 176.5 304 178" fill="none" stroke="#161616" stroke-width="2.7" stroke-linecap="round"/><path d="M 293 171 L 304 178 L 293 185" fill="none" stroke="#161616" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/><rect x="312.0" y="154.0" width="136" height="48" rx="12" fill="#FAF3E6" stroke="#161616" stroke-width="2.5"/><text x="380" y="185" text-anchor="middle" class="hd-node" filter="none">做准备</text><path d="M 456 178 Q 475.0 176.5 494 178" fill="none" stroke="#161616" stroke-width="2.7" stroke-linecap="round"/><path d="M 483 171 L 494 178 L 483 185" fill="none" stroke="#161616" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/><rect x="502.0" y="154.0" width="136" height="48" rx="12" fill="#FAF3E6" stroke="#161616" stroke-width="2.5"/><text x="570" y="185" text-anchor="middle" class="hd-node" filter="none">继续学</text><path d="M 560 148 Q 380 94 198 148" fill="none" stroke="#161616" stroke-width="2.7" stroke-linecap="round"/><path d="M 205.2 137.2 L 198 148 L 210.0 153.1" fill="none" stroke="#161616" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/><path d="M 204 210 Q 380 256 558 210" fill="none" stroke="#161616" stroke-width="2.7" stroke-linecap="round"/><path d="M 550.4 220.5 L 558 210 L 546.2 204.5" fill="none" stroke="#161616" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/><rect x="122.0" y="280.0" width="136" height="48" rx="12" fill="#FAF3E6" stroke="#161616" stroke-width="2.5"/><text x="190" y="311" text-anchor="middle" class="hd-node" filter="none">找需求</text><path d="M 266 304 Q 285.0 302.5 304 304" fill="none" stroke="#9E1C1C" stroke-width="3.0" stroke-linecap="round"/><path d="M 293 297 L 304 304 L 293 311" fill="none" stroke="#9E1C1C" stroke-width="3.0" stroke-linecap="round" stroke-linejoin="round"/><rect x="312.0" y="280.0" width="136" height="48" rx="12" fill="#FAF3E6" stroke="#161616" stroke-width="2.5"/><text x="380" y="311" text-anchor="middle" class="hd-node" filter="none">做交付</text><path d="M 456 304 Q 475.0 302.5 494 304" fill="none" stroke="#9E1C1C" stroke-width="3.0" stroke-linecap="round"/><path d="M 483 297 L 494 304 L 483 311" fill="none" stroke="#9E1C1C" stroke-width="3.0" stroke-linecap="round" stroke-linejoin="round"/><rect x="502.0" y="280.0" width="136" height="48" rx="12" fill="#FAF3E6" stroke="#9E1C1C" stroke-width="2.8"/><text x="570" y="311" text-anchor="middle" class="hd-node-red" filter="none">收款</text>
+  </g>
+
+  <text x="44" y="398" class="hd-foot">先找真实需求，再决定学什么工具。</text>
+</svg>
